@@ -1,0 +1,164 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+body::before{
+    background-image: url(american.jpg);
+    background-repeat: no-repeat;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    position: absolute;
+    z-index: -1;
+    filter: blur(4px);
+}
+html{
+    scroll-behavior: smooth;
+}
+h1 {
+    width: 100%;
+}
+
+.navbar {
+    background-color: rgb(83 83 83);
+    padding: 22px;
+    cursor: pointer;
+
+}
+
+.items {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.items h1 {
+    color: rgb(0, 110, 255);
+
+}
+
+.items li {
+    margin: 5px;
+    list-style: none;
+    width: 115px;
+
+}
+
+.items li a {
+    text-decoration: none;
+    color: white;
+}
+
+.items li a:hover {
+    color: blueviolet;
+
+}
+
+.divbar {
+    text-align: center;
+    margin: 100px;
+
+}
+
+.divbar .h1 {
+    color: rgb(255 0 0);
+}
+
+.divbar .h2 {
+    color: white;
+}
+
+.divbar .btn {
+    background-color: rgb(255, 77, 0);
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 5px;
+    color: white;
+    font: bold;
+    margin-top: 30px;
+}
+
+.divbar .btn:hover {
+    background-color: rgb(78, 72, 72);
+}
+
+h4 {
+    background-color: white;
+    width: 140px;
+    text-align: center;
+    align-items: center;
+    /* margin: 0px auto; */
+    margin-left: 59px;
+    padding: 7px;
+}
+
+.tour {
+    background-color: rgb(230, 218, 218);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 92%;
+    align-items: c;
+    margin: 0px auto;
+
+}
+
+
+.tour p {
+    margin-left: 19px;
+}
+
+
+.tour input {
+    margin-left: 19px;
+    padding: 8px;
+    border-radius: 2px;
+}
+
+.tour .div input {
+    width: 165px;
+}
+
+.tour select {
+    margin-left: 19px;
+    padding: 8px;
+    border-radius: 2px;
+    width: 183px;
+}
+
+.table3 {
+    float: right;
+    float: right;
+    /* margin-bottom: -74px; */
+    margin: 0px a;
+    margin: -109px 53% auto;
+}
+
+.table2 {
+    margin: -108px 217px auto;
+}
+
+.table4{
+    float: right;
+    margin: -57px 44% auto;
+}
+
+.btun{
+    background-color: rgb(255, 118, 27);
+    padding: 5px;
+    border-radius: 9px;
+    font:bold; 
+}
+
+.btun:hover{
+    background-color: rgb(91, 94, 96);
+}

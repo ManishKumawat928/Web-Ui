@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: aqua;
+    }
+
+    #greeting {
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    #inputName {
+        padding: 10px 20px;
+        margin-top: 20px;
+        font-size: 25px;
+    }
+
+    #btn {
+        border-radius: 5px;
+        color: white;
+        background-color: rgb(124, 255, 42);
+        font-size: 15px;
+        padding: 10px 25px;
+        cursor: pointer;
+    }
+
+    #message {
+        display: none;
+        margin-top: 20px;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    video {
+        height: 250px;
+        width: 30%;
+    }
+</style>
+
+<body>
+    <div id="greeting">
+        <h1 id="name">Happy Birthday!</h1>
+        <input type="text" id="inputName" placeholder="Enter your name">
+        <button id="btn">Submit</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        const inputName = document.getElementById('inputName')
+        const btn = document.getElementById('btn')
+        const message = document.getElementById('message')
+
+        btn.addEventListener('click', function () {
+            let name = inputName.value;
+            if (name) {
+                message.innerHTML = `Happy Birthday, ${name}!`
+                message.style.display = 'block'
+            }
+        })
+
+        btn.addEventListener('click', function changeColor() {
+
+            const randomColor = (Math.random() * 0xfffff * 1000000).toString(16)
+            const randomCode = "#" + randomColor.slice(0, 6)
+
+
+            document.body.style.backgroundColor = randomCode;
+        })
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body::before {
+    background-image: url(myself.jpg);
+    background-repeat: no-repeat;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    position: absolute;
+    z-index: -1;
+    filter: blur(4px);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+h1 {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    cursor: pointer;
+    background-color: rgb(73, 73, 80);
+    opacity: 0.8;
+}
+
+.items {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    margin: -5px;
+
+}
+
+.items li {
+
+    list-style: none;
+    padding: 30px;
+}
+
+
+.items li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.items li a:hover {
+    text-decoration: none;
+    color: rgb(243, 13, 13);
+}
+
+.navbar .items h1 {
+    color: white;
+}
+
+
+.sectionbar {
+    float: right;
+    padding: 95px;
+}
+
+.divbar p {
+    color: rgb(255, 255, 255);
+}
+
+.divbar h1 {
+    color: white;
+}
+
+.divbar .btn {
+    background-color: red;
+    color: white;
+    border: 3px solid black;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.divbar .btn:hover {
+    background-color: rgb(39, 31, 16);
+}
+
+.sectionbar .box {
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background-color: rgb(74, 4, 4);
+    margin: 10px;
+    padding: 43px;
+    width: 13%;
+    height: 16%;
+    /* border: 3px solid black; */
+    border-radius: 19px;
+    display: inline-table;
+}
+
+.box:hover {
+    background-color: rgb(117, 117, 55);
+}
+
+.box h4 {
+    color: white;
+    text-align: center;
+}
+
+.box p {
+    color: white;
+    text-align: center;
+}

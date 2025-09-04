@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fonts.googleapis.com/css?family=Baloo+Bhai&display=swap" rel="stylesheet">
+    <title>Manish Fitness</title>
+</head>
+<style>
+    body {
+        font-family: 'Baloo Bhai', cursive;
+        margin: 0;
+        padding: 0;
+        background: url('img/img1.jpg');
+        color: white;
+    }
+
+    head {
+        scroll-behavior: smooth;
+    }
+
+    .left {
+        display: inline-block;
+        position: absolute;
+        left: 60px;
+    }
+
+    .left img {
+        margin: 0px 17px;
+        width: 70px;
+
+
+    }
+
+    .left div {
+        text-align: center;
+        line-height: 19px;
+        font-size: 15px;
+    }
+
+    .mid {
+        display: block;
+        width: 50%;
+        margin: 20px auto;
+    }
+
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 34px;
+        display: inline-block;
+    }
+
+    .navbar {
+        display: inline-block;
+
+    }
+
+    .navbar li {
+        display: inline-block;
+        list-style: none;
+        font-size: 20px;
+
+    }
+
+    .navbar li a {
+        color: white;
+        text-decoration: none;
+        padding: 34px 23px;
+
+    }
+
+    .navbar li a:hover,
+    .navbar li a.active {
+        text-decoration: underline;
+        color: rgb(238, 53, 235);
+    }
+
+    .btn {
+        margin: 0px 9px;
+        color: white;
+        background-color: black;
+        padding: 4px 14px;
+        border: 2px solid greenyellow;
+        border-radius: 5px;
+        font-size: 15px;
+        cursor: pointer;
+        font-family: 'Baloo Bhai', cursive;
+    }
+
+    .btn:hover {
+        background-color: rgb(163, 103, 63);
+    }
+
+    .container {
+        /* border: 2px solid green; */
+        margin: 200px 84px;
+        padding: 68px 53px;
+        width: 33%;
+        border-radius: 20px;
+    }
+
+    .container h1 {
+        text-align: center;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .form-group input {
+        /* font-family: 'Baloo Bhai', cursive; */
+        text-align: center;
+        display: block;
+        width: 384px;
+        padding: 8px;
+        border: 2px solid black;
+        margin: 11px auto;
+        /* font-size: 23px; */
+        border-radius: 8px;
+    }
+
+    .container button {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        display: block;
+        width: 80%;
+        margin: 20px auto;
+    }
+</style>
+
+<body>
+    <header class="header">
+        <div class="left">
+            <!-- left box for logo -->
+            <img src="img/img4.jpg" alt="">
+            <div>Manish Fitness</div>
+
+        </div>
+        <div class="mid">
+            <!-- mid box for navbar -->
+            <ul class="navbar">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Fitness Calculater</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="right">
+            <!-- right box for button -->
+            <button class="btn">Call Us</button>
+            <button class="btn">Email Us</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Join the best gym of Shrimadhopur now</h1>
+        <form action="noaction.php">
+            <div class="form-group">
+                <input type="text" name="" placeholder="Enter your Name">
+                <input type="text" name="" placeholder="Enter your age">
+                <input type="text" name="" placeholder="Enter your Gender">
+                <input type="text" name="" placeholder="Enter your Locality">
+                <input type="email" name="" placeholder="Enter your Email Id">
+                <input type="number" name="" placeholder="Enter your Phone Number">
+            </div>
+        </form>
+        <button class="btn">Submit</button>
+    </div>
+</body>
+
+</html>

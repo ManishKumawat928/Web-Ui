@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color: aqua;
+        height: 100px;
+        width: 100px;
+    }
+
+    .container {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .leftImg {
+        float: left;
+    }
+
+
+    .leftImg img {
+        height: 92px;
+        margin: 10px 0;
+        cursor: pointer;
+        display: block;
+        opacity: 0.6;
+    }
+
+    .leftImg img:hover {
+        opacity: 1;
+    }
+
+    .MainImg {
+        float: right;
+        padding: 10px;
+    }
+
+    .MainImg img {
+        height: 500px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="leftImg">
+            <img src="img/acces2.jpg" onclick="myfunction(this)">
+            <img src="img/ig4.jpg" onclick="myfunction(this)">
+            <img src="img/img11.jpeg" onclick="myfunction(this)">
+            <img src="img/img3.jpg" onclick="myfunction(this)">
+            <img src="img/img5.jpg" onclick="myfunction(this)">
+        </div>
+        <div class="MainImg">
+            <img id="image" src="img/acces2.jpg">
+        </div>
+    </div>
+
+
+    <script>
+        function myfunction(e){
+            var fullImg = document.getElementById('image')
+            fullImg.src =e.src;
+        }
+
+
+    </script>
+</body>
+
+</html>
